@@ -1,0 +1,17 @@
+{
+  "note": "Fictional results for the paper being drafted.",
+  "institution": "Northbridge University (fictional)",
+  "course": "STAT 101, autumn semester",
+  "participants": 186,
+  "groups": {"spaced_retrieval": 94, "restudy_control": 92},
+  "intervention": "Three 15-minute retrieval quizzes spaced at 2, 7 and 21 days after each lecture",
+  "follow_up_weeks": 12,
+  "outcomes": {
+    "final_retention_score_mean": {"spaced_retrieval": 74.2, "restudy_control": 63.5},
+    "difference_points": 10.7,
+    "effect_size_d": 0.58,
+    "p_value": 0.001,
+    "attrition": {"spaced_retrieval": 6, "restudy_control": 8}
+  },
+  "limitations": ["single institution", "single course", "self-selected participants", "12-week follow-up only"]
+}

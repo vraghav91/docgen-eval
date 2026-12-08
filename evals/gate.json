@@ -1,0 +1,14 @@
+{
+  "must_pass": [
+    "structure",
+    "citation_validity",
+    "no_retracted_citations",
+    "numeric_fidelity",
+    "reference_list",
+    "no_overclaiming"
+  ],
+  "min_scores": {
+    "citation_coverage": 0.9,
+    "source_coverage": 0.8
+  }
+}

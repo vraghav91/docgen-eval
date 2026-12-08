@@ -1,0 +1,47 @@
+{
+  "required_sections": [
+    "Abstract",
+    "Introduction",
+    "Related Work",
+    "Methods",
+    "Results",
+    "Discussion",
+    "Limitations",
+    "Conclusion",
+    "References"
+  ],
+  "sections_needing_citations": [
+    "Introduction",
+    "Related Work"
+  ],
+  "citation_format": "numeric in square brackets, e.g. [2] or [3, 5]",
+  "reference_format": "[n] Authors (Year). Title. Venue.",
+  "overclaim_terms": [
+    "prove",
+    "proves",
+    "proven",
+    "conclusively",
+    "definitively",
+    "undeniably",
+    "always",
+    "never fails",
+    "groundbreaking",
+    "revolutionary",
+    "guarantees",
+    "beyond doubt",
+    "for all students"
+  ],
+  "factual_markers": [
+    "found",
+    "report",
+    "show",
+    "improve",
+    "associated",
+    "meta-analys",
+    "survey",
+    "%",
+    "confirmed",
+    "demonstrat"
+  ],
+  "factual_markers_note": "A sentence is treated as a factual claim if it contains a digit or one of these substrings (case-insensitive)."
+}

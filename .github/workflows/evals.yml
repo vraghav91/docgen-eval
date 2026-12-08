@@ -1,0 +1,25 @@
+name: evals
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - name: Unit tests for checks
+        run: pytest -q
+      - name: Gate on the good draft (should pass)
+        run: python evals/run_eval.py samples/draft_v1.md
+      - name: Gate on the regressed draft (should be blocked)
+        run: |
+          if python evals/run_eval.py samples/draft_v2.md; then
+            echo "Gate should have blocked draft_v2"; exit 1
+          fi
+          echo "draft_v2 correctly blocked"

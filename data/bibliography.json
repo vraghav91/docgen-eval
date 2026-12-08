@@ -1,0 +1,22 @@
+{
+  "paper_topic": "Spaced Retrieval Practice and Long-Term Retention in First-Year Statistics Students (fictional, Northbridge University)",
+  "note": "All works, authors and figures below are fictional and exist only to test document-generation evals.",
+  "references": [
+    {"id": 1, "authors": "Hale, M. and Okafor, J.", "year": 2016, "title": "Retrieval practice and durable learning in undergraduate science", "venue": "Journal of Learning Research", "retracted": false,
+     "findings": "Across 4 experiments with 312 undergraduates, retrieval practice improved final test scores by 14 percentage points over restudy after one week."},
+    {"id": 2, "authors": "Lindqvist, A.", "year": 2018, "title": "Spacing effects in mathematics instruction: a meta-analysis", "venue": "Educational Psychology Review Letters", "retracted": false,
+     "findings": "Meta-analysis of 29 studies. Spaced practice produced a pooled effect size of d = 0.42 on delayed tests compared with massed practice."},
+    {"id": 3, "authors": "Banerjee, S., Cole, T. and Ruiz, P.", "year": 2019, "title": "Low-stakes quizzing in large introductory statistics courses", "venue": "Statistics Education Quarterly", "retracted": false,
+     "findings": "In a course of 540 students, weekly low-stakes quizzes were associated with a 6% reduction in course failure rates."},
+    {"id": 4, "authors": "Moreau, L.", "year": 2020, "title": "Why students prefer rereading: metacognitive illusions in study choices", "venue": "Cognition and Instruction Notes", "retracted": false,
+     "findings": "Survey of 1,105 students: 68% named rereading as their main study strategy, and 11% reported using self-testing."},
+    {"id": 5, "authors": "Tanaka, R. and Webb, H.", "year": 2021, "title": "Retention curves for statistical concepts over a semester", "venue": "Journal of Quantitative Education", "retracted": false,
+     "findings": "Without review, students retained 52% of statistical concepts 10 weeks after first instruction."},
+    {"id": 6, "authors": "Pryce, D.", "year": 2017, "title": "A single spaced session doubles retention", "venue": "Learning Today", "retracted": true,
+     "findings": "Claimed a 100% gain in retention from one spaced review session. Retracted in 2019 due to data errors."},
+    {"id": 7, "authors": "Adeyemi, K. and Novak, E.", "year": 2022, "title": "Spaced retrieval with adaptive scheduling in online courses", "venue": "Computers and Learning", "retracted": false,
+     "findings": "Adaptive spacing improved 8-week retention by 9 percentage points over fixed spacing in 2 online courses with 760 learners."},
+    {"id": 8, "authors": "Fischer, B.", "year": 2023, "title": "Test anxiety and frequent quizzing: a randomised study", "venue": "Journal of Assessment Psychology", "retracted": false,
+     "findings": "Frequent low-stakes quizzing did not increase test anxiety (scale change of 0.1 points, not significant) among 204 students."}
+  ]
+}
